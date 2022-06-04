@@ -1,0 +1,1 @@
+Cast them by clicking and dragging with your wand.
